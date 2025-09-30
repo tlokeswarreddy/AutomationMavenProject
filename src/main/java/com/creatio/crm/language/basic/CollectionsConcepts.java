@@ -51,6 +51,7 @@ public class CollectionsConcepts {
 		empNames1.add("Roja");
 		empNames1.add("Aadvika");
 		empNames1.add("Aadvika");
+		empNames1.add(null);
 
 		System.out.println("LinkedList "+empNames1);
 		

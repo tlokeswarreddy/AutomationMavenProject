@@ -32,6 +32,8 @@ public class Practice4 {
 		System.out.println(maxProfit);
 		System.out.println(buyDay);
 		System.out.println(sellDay);
+		
+		System.out.println(System.getProperty("user.dir"));
 
 	}
 

@@ -59,6 +59,18 @@ for(int i=value.length()-1; i>=0; i--) {
 		
 		System.out.println(amount2);
 		
+		
+		String num="10";
+		
+		int s=Integer.parseInt(num);
+		
+		String s1=Integer.toString(s);
+		
+		
+		
+		
+		System.out.println(s1);
+;		
 		//Reference type casting
 		
 		//typecastclass1 obj=new typecastclass2();
